@@ -1,16 +1,26 @@
-import { useEffect, useMemo, useState } from 'react';
+import { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import { AtelierAndStoreSection } from './components/AtelierAndStoreSection';
 import { CurtainReveal } from './components/CurtainReveal';
 import { HeroSection } from './components/HeroSection';
 import { MoodsSection } from './components/MoodsSection';
 import { Navbar } from './components/Navbar';
 import { PickASilkSection } from './components/PickASilkSection';
-import { ShoppingBagDrawer } from './components/ShoppingBagDrawer';
-import { TemplateStudioDrawer } from './components/TemplateStudioDrawer';
 import { TheRackSection } from './components/TheRackSection';
 import { TryTheLookSection } from './components/TryTheLookSection';
 import { BRAND_PRESETS } from './data/presets';
 import type { BrandConfig, CartItem } from './types/brand';
+
+const ShoppingBagDrawer = lazy(() =>
+  import('./components/ShoppingBagDrawer').then((m) => ({
+    default: m.ShoppingBagDrawer,
+  }))
+);
+
+const TemplateStudioDrawer = lazy(() =>
+  import('./components/TemplateStudioDrawer').then((m) => ({
+    default: m.TemplateStudioDrawer,
+  }))
+);
 
 const SECTION_IDS = [
   'home',
@@ -29,9 +39,9 @@ export function App() {
   const [selectedLookId, setSelectedLookId] = useState<string | null>(null);
   const [cart, setCart] = useState<CartItem[]>([]);
   const [bagOpen, setBagOpen] = useState(false);
+  const [studioOpen, setStudioOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
-  // Sync theme CSS custom properties & page title whenever brand changes
   useEffect(() => {
     const root = document.documentElement;
     root.style.setProperty('--brand-primary', brand.theme.primary);
@@ -42,7 +52,6 @@ export function App() {
     document.title = `${brand.name} — ${brand.tagline}`;
   }, [brand]);
 
-  // Track visible section for active nav pill
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -128,10 +137,7 @@ export function App() {
       />
 
       <main className="flex-1">
-        <HeroSection
-          brand={brand}
-          onReplayCurtain={() => setCurtainOpen(true)}
-        />
+        <HeroSection brand={brand} />
 
         <MoodsSection brand={brand} onSelectMood={handleSelectMood} />
 
@@ -147,33 +153,43 @@ export function App() {
 
         <TheRackSection brand={brand} onAddToCart={handleAddToCart} />
 
-        <AtelierAndStoreSection brand={brand} />
+        <AtelierAndStoreSection
+          brand={brand}
+          onOpenHouseStudio={() => setStudioOpen(true)}
+        />
       </main>
 
-      <ShoppingBagDrawer
-        brand={brand}
-        isOpen={bagOpen}
-        items={cart}
-        onClose={() => setBagOpen(false)}
-        onUpdateQty={handleUpdateQty}
-        onRemove={handleRemoveItem}
-        onClear={() => setCart([])}
-      />
+      <Suspense fallback={null}>
+        {bagOpen && (
+          <ShoppingBagDrawer
+            brand={brand}
+            isOpen={bagOpen}
+            items={cart}
+            onClose={() => setBagOpen(false)}
+            onUpdateQty={handleUpdateQty}
+            onRemove={handleRemoveItem}
+            onClear={() => setCart([])}
+          />
+        )}
 
-      <TemplateStudioDrawer
-        brand={brand}
-        onSelectPreset={(preset) => {
-          setBrand(preset);
-          setSelectedLookId(null);
-          showToast(`Switched brand to ${preset.name}`);
-        }}
-        onUpdateBrand={setBrand}
-      />
+        {studioOpen && (
+          <TemplateStudioDrawer
+            brand={brand}
+            isOpen={studioOpen}
+            onClose={() => setStudioOpen(false)}
+            onSelectPreset={(preset) => {
+              setBrand(preset);
+              setSelectedLookId(null);
+              showToast(`Switched atelier to ${preset.name}`);
+            }}
+            onUpdateBrand={setBrand}
+          />
+        )}
+      </Suspense>
 
-      {/* Toast Notification */}
       {toastMessage && (
         <div
-          className="fixed bottom-4 right-4 z-50 rounded-full px-5 py-2.5 text-xs font-semibold text-white shadow-xl transition-all"
+          className="fixed bottom-4 right-4 z-50 rounded-full px-5 py-2.5 text-xs font-semibold text-white shadow-xl animate-fade-rise"
           style={{ backgroundColor: brand.theme.primary }}
         >
           {toastMessage}

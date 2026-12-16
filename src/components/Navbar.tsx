@@ -23,34 +23,31 @@ export function Navbar({ brand, activeSection, cartCount, onOpenCart }: NavbarPr
 
   const scrollTo = (id: string) => {
     setMobileOpen(false);
-    const el = document.getElementById(id);
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-black/8 bg-white/92 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-stone-900/8 bg-[#FCFBF8]/92 backdrop-blur-md transition-colors">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
-        {/* Wordmark */}
+        {/* Couture Wordmark */}
         <button
           type="button"
           onClick={() => scrollTo('home')}
-          className="text-left group cursor-pointer"
+          className="text-left group cursor-pointer focus:outline-none"
         >
           <span
-            className="block font-wordmark text-xl sm:text-2xl font-bold tracking-[0.18em] leading-none"
+            className="block font-wordmark text-2xl sm:text-[1.7rem] font-semibold tracking-[0.22em] leading-none transition-opacity group-hover:opacity-80"
             style={{ color: brand.theme.primary }}
           >
             {brand.name}
           </span>
-          <span className="mt-1 block text-[9px] font-medium tracking-[0.25em] uppercase text-stone-500">
+          <span className="mt-1 block text-[9px] font-medium tracking-[0.28em] uppercase text-stone-500">
             {brand.originSubtitle}
           </span>
         </button>
 
         {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center gap-1">
+        <nav className="hidden lg:flex items-center gap-1.5">
           {NAV_LINKS.map((link) => {
             const isActive = activeSection === link.id;
             return (
@@ -58,16 +55,16 @@ export function Navbar({ brand, activeSection, cartCount, onOpenCart }: NavbarPr
                 key={link.id}
                 type="button"
                 onClick={() => scrollTo(link.id)}
-                className={`px-3.5 py-1.5 rounded-full text-xs font-medium tracking-wide transition-all cursor-pointer ${
+                className={`relative px-3.5 py-1.5 rounded-full text-[12px] font-medium tracking-wide transition-all duration-300 cursor-pointer ${
                   isActive
-                    ? 'text-stone-900 shadow-xs'
-                    : 'text-stone-600 hover:text-stone-900 hover:bg-stone-100'
+                    ? 'text-stone-950'
+                    : 'text-stone-600 hover:text-stone-950'
                 }`}
                 style={
                   isActive
                     ? {
-                        backgroundColor: `${brand.theme.accent}35`,
-                        border: `1px solid ${brand.theme.accent}70`,
+                        backgroundColor: '#EFE9DD',
+                        boxShadow: `inset 0 0 0 1px ${brand.theme.accent}55`,
                       }
                     : undefined
                 }
@@ -83,14 +80,14 @@ export function Navbar({ brand, activeSection, cartCount, onOpenCart }: NavbarPr
           <button
             type="button"
             onClick={onOpenCart}
-            className="relative flex items-center gap-1.5 rounded-full border border-stone-200 bg-stone-50 px-3 py-1.5 text-xs font-medium text-stone-800 hover:border-stone-400 transition cursor-pointer"
+            className="relative flex items-center gap-1.5 rounded-full border border-stone-300/80 bg-white px-3.5 py-1.5 text-xs font-medium text-stone-800 hover:border-stone-500 transition-colors cursor-pointer"
             aria-label="Open shopping bag"
           >
-            <ShoppingBag className="h-4 w-4" style={{ color: brand.theme.primary }} />
+            <ShoppingBag className="h-3.5 w-3.5" style={{ color: brand.theme.primary }} />
             <span className="hidden sm:inline">Bag</span>
             {cartCount > 0 && (
               <span
-                className="flex h-4 min-w-4 items-center justify-center rounded-full px-1 text-[10px] font-bold text-white"
+                className="flex h-4 min-w-4 items-center justify-center rounded-full px-1 text-[10px] font-semibold text-white"
                 style={{ backgroundColor: brand.theme.primary }}
               >
                 {cartCount}
@@ -101,7 +98,7 @@ export function Navbar({ brand, activeSection, cartCount, onOpenCart }: NavbarPr
           <button
             type="button"
             onClick={() => scrollTo('visit-store')}
-            className="hidden sm:inline-flex items-center rounded-full px-4 py-2 text-xs font-semibold tracking-wide text-white shadow-sm transition hover:opacity-95 cursor-pointer"
+            className="hidden sm:inline-flex items-center rounded-full px-5 py-2 text-[11px] font-semibold tracking-[0.12em] uppercase text-white transition-all duration-300 hover:opacity-92 cursor-pointer"
             style={{ backgroundColor: brand.theme.primary }}
           >
             Visit the Store
@@ -120,13 +117,13 @@ export function Navbar({ brand, activeSection, cartCount, onOpenCart }: NavbarPr
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden border-t border-stone-200 bg-white px-4 py-4 space-y-1.5">
+        <div className="lg:hidden border-t border-stone-200 bg-[#FCFBF8] px-4 py-4 space-y-1 animate-fade-rise">
           {NAV_LINKS.map((link) => (
             <button
               key={link.id}
               type="button"
               onClick={() => scrollTo(link.id)}
-              className="block w-full text-left rounded-lg px-3 py-2 text-sm font-medium text-stone-700 hover:bg-stone-100"
+              className="block w-full text-left rounded-lg px-3 py-2.5 text-sm font-medium text-stone-700 hover:bg-stone-100"
             >
               {link.label}
             </button>
@@ -134,7 +131,7 @@ export function Navbar({ brand, activeSection, cartCount, onOpenCart }: NavbarPr
           <button
             type="button"
             onClick={() => scrollTo('visit-store')}
-            className="mt-2 block w-full rounded-full py-2.5 text-center text-xs font-semibold text-white"
+            className="mt-2 block w-full rounded-full py-2.5 text-center text-xs font-semibold tracking-wider uppercase text-white"
             style={{ backgroundColor: brand.theme.primary }}
           >
             Visit the Store

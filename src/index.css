@@ -1,63 +1,109 @@
 @import "tailwindcss";
 
 :root {
-  --brand-primary: #7A0D18;
-  --brand-primary-dark: #53070F;
-  --brand-accent: #C99738;
-  --brand-surface: #FAF7F2;
-  --brand-ink: #1F1715;
+  --brand-primary: #5E0B15;
+  --brand-primary-dark: #3B060D;
+  --brand-accent: #A8843B;
+  --brand-surface: #F7F3EB;
+  --brand-surface-alt: #EFE9DD;
+  --brand-ink: #171311;
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
   body {
     background-color: var(--brand-surface);
     color: var(--brand-ink);
-    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    font-family: "Manrope", system-ui, -apple-system, sans-serif;
     overflow-x: hidden;
+    font-variant-numeric: tabular-nums;
   }
 
   h1, h2, h3, .font-editorial {
+    font-family: "Bodoni Moda", "Cormorant Garamond", Georgia, serif;
+    letter-spacing: -0.015em;
+  }
+
+  .font-italic-serif {
     font-family: "Cormorant Garamond", Georgia, serif;
+    font-style: italic;
   }
 
   .font-wordmark {
-    font-family: "Cinzel", Georgia, serif;
+    font-family: "Bodoni Moda", Georgia, serif;
   }
 }
 
+/* Smooth GPU-composited marquee */
 @keyframes marqueeScroll {
   0% {
-    transform: translateX(0%);
+    transform: translate3d(0%, 0, 0);
   }
   100% {
-    transform: translateX(-50%);
+    transform: translate3d(-50%, 0, 0);
   }
 }
 
 .animate-marquee {
   display: flex;
   width: max-content;
-  animation: marqueeScroll 32s linear infinite;
+  will-change: transform;
+  animation: marqueeScroll 42s linear infinite;
 }
 
 .animate-marquee:hover {
   animation-play-state: paused;
 }
 
+/* Subtle Ken Burns zoom */
 @keyframes slowZoom {
   0% {
-    transform: scale(1);
+    transform: scale3d(1, 1, 1);
   }
   100% {
-    transform: scale(1.06);
+    transform: scale3d(1.055, 1.055, 1);
   }
 }
 
 .animate-slow-zoom {
-  animation: slowZoom 14s ease-out forwards;
+  will-change: transform;
+  animation: slowZoom 18s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
-/* Hide scrollbars nicely for horizontal carousels */
+/* Editorial fade & rise */
+@keyframes fadeRise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-fade-rise {
+  animation: fadeRise 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee,
+  .animate-slow-zoom,
+  .animate-fade-rise {
+    animation: none !important;
+  }
+}
+
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }

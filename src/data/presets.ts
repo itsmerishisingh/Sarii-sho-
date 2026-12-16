@@ -17,7 +17,7 @@ const SHARED_LOOKS = [
         category: 'Saree' as const,
         price: 34500,
         note: '6.2m with unstitched zari-bordered silk blouse piece',
-        swatchColor: '#D96B1B',
+        swatchColor: '#B8541A',
       },
       {
         id: 'p-saffron-blouse',
@@ -25,7 +25,7 @@ const SHARED_LOOKS = [
         category: 'Blouse' as const,
         price: 4800,
         note: 'Tailored sweetheart neckline with woven zari cuffs',
-        swatchColor: '#C85814',
+        swatchColor: '#9E4514',
       },
       {
         id: 'p-saffron-jewelry',
@@ -33,7 +33,7 @@ const SHARED_LOOKS = [
         category: 'Jewelry' as const,
         price: 6200,
         note: '22k gold-dipped sterling silver with Kemp accents',
-        swatchColor: '#C99738',
+        swatchColor: '#A8843B',
       },
       {
         id: 'p-saffron-footwear',
@@ -41,7 +41,7 @@ const SHARED_LOOKS = [
         category: 'Footwear' as const,
         price: 3200,
         note: 'Cushioned vegetable-tanned leather sole',
-        swatchColor: '#B5893C',
+        swatchColor: '#967133',
       },
     ],
   },
@@ -61,7 +61,7 @@ const SHARED_LOOKS = [
         category: 'Saree' as const,
         price: 42000,
         note: 'Pure Banarasi Katan silk · 180 loom hours',
-        swatchColor: '#1E3A8A',
+        swatchColor: '#1B346E',
       },
       {
         id: 'p-cobalt-blouse',
@@ -69,7 +69,7 @@ const SHARED_LOOKS = [
         category: 'Blouse' as const,
         price: 5200,
         note: 'Classic boat neck with concealed side zip',
-        swatchColor: '#172E6E',
+        swatchColor: '#152754',
       },
       {
         id: 'p-cobalt-jewelry',
@@ -77,7 +77,7 @@ const SHARED_LOOKS = [
         category: 'Jewelry' as const,
         price: 5900,
         note: 'Hand-set freshwater pearls in antique gold',
-        swatchColor: '#EFECE6',
+        swatchColor: '#ECE7DD',
       },
       {
         id: 'p-cobalt-potli',
@@ -85,7 +85,7 @@ const SHARED_LOOKS = [
         category: 'Potli' as const,
         price: 3800,
         note: 'Braided pearl drawstring & silk lining',
-        swatchColor: '#1C2951',
+        swatchColor: '#1A2444',
       },
     ],
   },
@@ -97,7 +97,7 @@ const SHARED_LOOKS = [
     price: 58000,
     image: '/images/look-rani-pink.jpg',
     description:
-      'An auspicious bridal rani pink weave blanketed in delicate floral jaal and framed by a luminous gold border.',
+      'An auspicious bridal rani weave blanketed in delicate floral jaal and framed by a luminous antique gold border.',
     pieces: [
       {
         id: 'p-rani-saree',
@@ -105,7 +105,7 @@ const SHARED_LOOKS = [
         category: 'Saree' as const,
         price: 58000,
         note: 'Signature bridal heirloom · Silk Mark certified',
-        swatchColor: '#B81D5B',
+        swatchColor: '#961C4D',
       },
       {
         id: 'p-rani-blouse',
@@ -113,7 +113,7 @@ const SHARED_LOOKS = [
         category: 'Blouse' as const,
         price: 6400,
         note: 'Hand-embroidered neckline & scalloped hem',
-        swatchColor: '#9E144B',
+        swatchColor: '#7D143E',
       },
       {
         id: 'p-rani-jewelry',
@@ -121,7 +121,7 @@ const SHARED_LOOKS = [
         category: 'Jewelry' as const,
         price: 12500,
         note: 'Uncut Polki-inspired kundan with matching studs',
-        swatchColor: '#D4AF37',
+        swatchColor: '#B89348',
       },
       {
         id: 'p-rani-potli',
@@ -129,7 +129,7 @@ const SHARED_LOOKS = [
         category: 'Potli' as const,
         price: 4100,
         note: 'Gota patti border with tassel drops',
-        swatchColor: '#D8B467',
+        swatchColor: '#C5A563',
       },
     ],
   },
@@ -149,7 +149,7 @@ const SHARED_LOOKS = [
         category: 'Saree' as const,
         price: 38500,
         note: 'Featherweight tissue silk with subtle gold sheen',
-        swatchColor: '#EAE0CC',
+        swatchColor: '#E5DAC5',
       },
       {
         id: 'p-ivory-blouse',
@@ -157,7 +157,7 @@ const SHARED_LOOKS = [
         category: 'Blouse' as const,
         price: 4900,
         note: 'Structured princess seams with golden piping',
-        swatchColor: '#DCC9A3',
+        swatchColor: '#D4C19B',
       },
       {
         id: 'p-ivory-jewelry',
@@ -165,7 +165,7 @@ const SHARED_LOOKS = [
         category: 'Jewelry' as const,
         price: 7800,
         note: 'Ivory enamel reverse with pearl clusters',
-        swatchColor: '#D4AF37',
+        swatchColor: '#B89348',
       },
       {
         id: 'p-ivory-footwear',
@@ -173,7 +173,7 @@ const SHARED_LOOKS = [
         category: 'Footwear' as const,
         price: 3600,
         note: 'Soft padded leather footbed',
-        swatchColor: '#CBB280',
+        swatchColor: '#B89F72',
       },
     ],
   },
@@ -193,7 +193,7 @@ const SHARED_LOOKS = [
         category: 'Saree' as const,
         price: 36000,
         note: 'Rich jewel-toned Katan silk with heirloom pallu',
-        swatchColor: '#581C3D',
+        swatchColor: '#4E1A36',
       },
       {
         id: 'p-plum-blouse',
@@ -201,7 +201,7 @@ const SHARED_LOOKS = [
         category: 'Blouse' as const,
         price: 5100,
         note: 'Deep back tie with hand-tasselled dori',
-        swatchColor: '#45132E',
+        swatchColor: '#3B1128',
       },
       {
         id: 'p-plum-jewelry',
@@ -209,15 +209,15 @@ const SHARED_LOOKS = [
         category: 'Jewelry' as const,
         price: 6800,
         note: 'Handcrafted filigree work in warm brass-gold',
-        swatchColor: '#C59B38',
+        swatchColor: '#A8843B',
       },
       {
         id: 'p-plum-potli',
-        name: 'Maroon Zari Heritage Clutch',
+        name: 'Oxblood Zari Heritage Clutch',
         category: 'Potli' as const,
         price: 3900,
         note: 'Detachable antique chain strap',
-        swatchColor: '#7A0D18',
+        swatchColor: '#5E0B15',
       },
     ],
   },
@@ -237,7 +237,7 @@ const SHARED_LOOKS = [
         category: 'Saree' as const,
         price: 29999,
         note: 'Breathable handloom weave · Effortless pleating',
-        swatchColor: '#115E3C',
+        swatchColor: '#144D34',
       },
       {
         id: 'p-emerald-blouse',
@@ -245,7 +245,7 @@ const SHARED_LOOKS = [
         category: 'Blouse' as const,
         price: 4400,
         note: 'Tailored fit with crimson-gold sleeve piping',
-        swatchColor: '#0C472D',
+        swatchColor: '#0E3B27',
       },
       {
         id: 'p-emerald-jewelry',
@@ -253,7 +253,7 @@ const SHARED_LOOKS = [
         category: 'Jewelry' as const,
         price: 8900,
         note: 'Classic Kasu Mala inspired heirloom motif',
-        swatchColor: '#C99738',
+        swatchColor: '#A8843B',
       },
       {
         id: 'p-emerald-footwear',
@@ -261,7 +261,7 @@ const SHARED_LOOKS = [
         category: 'Footwear' as const,
         price: 3400,
         note: 'Low block heel for all-day celebrations',
-        swatchColor: '#BA8C3A',
+        swatchColor: '#9E7936',
       },
     ],
   },
@@ -275,8 +275,8 @@ const SHARED_POSTER_SILKS = [
     line2: 'CHECK',
     weave: 'Royal Cobalt & Zari Kadwa',
     price: 29999,
-    cardBg: '#7A0D18',
-    textColor: '#FDE68A',
+    cardBg: '#5E0B15',
+    textColor: '#F2E3C6',
     image: '/images/look-royal-blue.jpg',
   },
   {
@@ -286,8 +286,8 @@ const SHARED_POSTER_SILKS = [
     line2: 'GARDEN',
     weave: 'Ivory Tissue Gold',
     price: 32000,
-    cardBg: '#E69A24',
-    textColor: '#3B180E',
+    cardBg: '#A6752B',
+    textColor: '#FFFDF8',
     image: '/images/look-ivory-tissue.jpg',
   },
   {
@@ -297,8 +297,8 @@ const SHARED_POSTER_SILKS = [
     line2: 'RANI',
     weave: 'Bridal Magenta Brocade',
     price: 34000,
-    cardBg: '#B81D5B',
-    textColor: '#FFF7ED',
+    cardBg: '#7E1742',
+    textColor: '#FBF4EC',
     image: '/images/look-rani-pink.jpg',
   },
   {
@@ -308,8 +308,8 @@ const SHARED_POSTER_SILKS = [
     line2: 'GOLD',
     weave: 'Saffron Temple Kanjeevaram',
     price: 38000,
-    cardBg: '#D97706',
-    textColor: '#FFFBEB',
+    cardBg: '#9B4A1B',
+    textColor: '#FAF3E7',
     image: '/images/look-saffron.jpg',
   },
   {
@@ -319,8 +319,8 @@ const SHARED_POSTER_SILKS = [
     line2: 'CHECK',
     weave: 'Emerald Handloom Check',
     price: 24000,
-    cardBg: '#0E5A3E',
-    textColor: '#FDE68A',
+    cardBg: '#124632',
+    textColor: '#EFE4CE',
     image: '/images/look-emerald-check.jpg',
   },
   {
@@ -330,8 +330,8 @@ const SHARED_POSTER_SILKS = [
     line2: 'MAROON',
     weave: 'Aubergine Katan Silk',
     price: 28500,
-    cardBg: '#4C1028',
-    textColor: '#FCD34D',
+    cardBg: '#3E1124',
+    textColor: '#EBD9B4',
     image: '/images/look-plum-gold.jpg',
   },
 ];
@@ -386,16 +386,16 @@ const SHARED_RACK_SILKS = [
 
 export const BRAND_PRESETS: BrandConfig[] = [
   {
-    id: 'zariya',
-    name: 'ZARIYA',
+    id: 'razy',
+    name: 'RAZY',
     originSubtitle: 'BANARAS · EST. 1984',
-    tagline: 'Heritage Handloom Silks & Bridal Atelier',
+    tagline: 'Couture Handloom Silks & Bridal Atelier',
     theme: {
-      primary: '#7A0D18',
-      primaryDark: '#53070F',
-      accent: '#C99738',
-      surface: '#FAF7F2',
-      ink: '#1F1715',
+      primary: '#5E0B15',
+      primaryDark: '#3B060D',
+      accent: '#A8843B',
+      surface: '#F7F3EB',
+      ink: '#171311',
     },
     curtainImage: '/images/curtain-silk.jpg',
     hero: {
@@ -404,10 +404,10 @@ export const BRAND_PRESETS: BrandConfig[] = [
       headlines: [
         'Woven by hand, thread by thread.',
         'An heirloom from the first fold.',
-        'Woven for Every Story.',
+        'Crafted for quiet grandeur.',
       ],
       subcopy:
-        'Each Zariya drape begins on a heritage pit loom in Varanasi, pairing pure mulberry silk with tested silver-gold zari.',
+        'Each RAZY drape begins on a heritage pit loom in Varanasi, pairing pure mulberry silk with tested silver-gold zari.',
       primaryCta: 'Try the Look',
       secondaryCta: 'Explore the Rail',
       tickerItems: [
@@ -416,8 +416,8 @@ export const BRAND_PRESETS: BrandConfig[] = [
         'TEMPLE BORDERS',
         'BRIDAL SILK',
         'BANARASI',
-        'THE RACK: Browse the full rail of silks',
-        'BRIDAL: Real zari for the day that matters',
+        'THE RACK · ARCHIVE SILKS',
+        'BRIDAL · REAL ZARI FOR THE DAY THAT MATTERS',
       ],
     },
     moodsSection: {
@@ -470,23 +470,23 @@ export const BRAND_PRESETS: BrandConfig[] = [
     },
     tryTheLook: {
       heading: 'Try the Look.',
-      subheading: 'Six looks, styled head to toe. Tap a drape to see every piece.',
+      subheading: 'Six looks, styled head to toe. Tap any drape to examine every piece.',
       looks: SHARED_LOOKS,
     },
     pickASilk: {
       heading: 'Pick a Silk',
-      subheading: 'Signature weaves from our heritage looms — bold palettes, pure zari.',
+      subheading: 'Signature weaves from our Varanasi looms — deep mineral dyes and pure zari.',
       items: SHARED_POSTER_SILKS,
     },
     theRack: {
       heading: 'Every silk, on the rail.',
-      subheading: 'Glide along our boutique rail. Tap any hanger to inspect its weave and reserve it.',
+      subheading: 'Glide through the studio rail. Select any hanger to inspect its weave.',
       items: SHARED_RACK_SILKS,
     },
     atelier: {
       eyebrow: 'THE ATELIER · VARANASI',
       heading: 'Four decades of living handloom craft.',
-      body: 'Behind every Zariya saree sits a master karigar family whose rhythmic shuttle work has passed through three generations. We dye our yarns in small batches using mineral-safe pigments and weave strictly on wooden pit looms—never powerlooms.',
+      body: 'Behind every RAZY saree sits a master karigar family whose rhythmic shuttle work has passed through three generations. We dye our yarns in small batches using mineral-safe pigments and weave strictly on wooden pit looms—never powerlooms.',
       image: '/images/atelier-loom.jpg',
       stats: [
         { value: '180+', label: 'Loom hours per bridal drape' },
@@ -506,14 +506,14 @@ export const BRAND_PRESETS: BrandConfig[] = [
       locations: [
         {
           city: 'Varanasi Flagship',
-          name: 'Zariya Haveli — Chowk',
+          name: 'RAZY Haveli — Chowk',
           address: '14 Dashashwamedh Heritage Lane, Varanasi 221001',
           hours: 'Tue – Sun · 11:00 AM – 8:00 PM',
           phone: '+91 542 240 1984',
         },
         {
           city: 'New Delhi Salon',
-          name: 'Zariya Atelier — Mehrauli',
+          name: 'RAZY Atelier — Mehrauli',
           address: 'One Style Mile Courtyard, Mehrauli, New Delhi 110030',
           hours: 'Daily · 11:00 AM – 8:30 PM',
           phone: '+91 11 4108 1984',
@@ -527,11 +527,11 @@ export const BRAND_PRESETS: BrandConfig[] = [
     originSubtitle: 'KANCHIPURAM · EST. 1962',
     tagline: 'Sacred Korvai Borders & Temple Silks',
     theme: {
-      primary: '#0E4D3A',
-      primaryDark: '#073326',
-      accent: '#C89B3C',
-      surface: '#FBF9F4',
-      ink: '#15201B',
+      primary: '#0E4232',
+      primaryDark: '#082A20',
+      accent: '#A8843B',
+      surface: '#F7F4EC',
+      ink: '#151E1A',
     },
     curtainImage: '/images/curtain-silk.jpg',
     hero: {
@@ -552,7 +552,7 @@ export const BRAND_PRESETS: BrandConfig[] = [
         'TEMPLE ZARI',
         'MUHURTHAM SILKS',
         'KANCHIPURAM',
-        'THE RACK: Handwoven heirloom checks',
+        'THE RACK · HANDWOVEN HEIRLOOM CHECKS',
       ],
     },
     moodsSection: {
@@ -662,11 +662,11 @@ export const BRAND_PRESETS: BrandConfig[] = [
     originSubtitle: 'KOLKATA · EST. 1998',
     tagline: 'Contemporary Jamdani, Organza & Heirloom Silks',
     theme: {
-      primary: '#1B2A4A',
-      primaryDark: '#101A30',
-      accent: '#C68B59',
-      surface: '#F9F7F4',
-      ink: '#171A21',
+      primary: '#192642',
+      primaryDark: '#0F182B',
+      accent: '#A87C51',
+      surface: '#F7F4EF',
+      ink: '#161920',
     },
     curtainImage: '/images/curtain-silk.jpg',
     hero: {
