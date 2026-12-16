@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #7A0D18;
+  --brand-primary-dark: #53070F;
+  --brand-accent: #C99738;
+  --brand-surface: #FAF7F2;
+  --brand-ink: #1F1715;
+}
+
+@layer base {
+  body {
+    background-color: var(--brand-surface);
+    color: var(--brand-ink);
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+
+  .font-wordmark {
+    font-family: "Cinzel", Georgia, serif;
+  }
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes slowZoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.06);
+  }
+}
+
+.animate-slow-zoom {
+  animation: slowZoom 14s ease-out forwards;
+}
+
+/* Hide scrollbars nicely for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

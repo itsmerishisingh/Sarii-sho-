@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Logs & local env
+logs/
+*.log
+.env
+.env.*
+!.env.example
+
+# Editor & OS
+.DS_Store
+*.local
+.vscode/*
+!.vscode/extensions.json
